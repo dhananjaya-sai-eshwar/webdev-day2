@@ -1,0 +1,61 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+  background-color: whitesmoke;
+}
+h1{
+  color:darkolivegreen
+}
+
+/* Simple Navigation */
+nav {
+  background: grey;
+  color: white;
+  padding: 10px;
+}
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+}
+nav a:hover {
+  color: blue;
+}
+
+/* Table */
+table {
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 8px;
+}
+
+/* Form */
+form {
+  margin-top: 20px;
+}
+input, textarea, select, button {
+  margin-top: 5px;
+  padding: 5px;
+}
+button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+}
+button:hover {
+  background: black;
+}
+img {
+    display: block;
+    border-radius: 10px;
+}
+footer {
+  background: gray;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
